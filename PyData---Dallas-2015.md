@@ -1,4 +1,4 @@
-###[A Thorough Machine Learning Pipeline via Scikit Learn](https://www.youtube.com/watch?v=1J7-p3ueQk0)
+####[A Thorough Machine Learning Pipeline via Scikit Learn](https://www.youtube.com/watch?v=1J7-p3ueQk0)
 * By: Bugra Akyildiz
 * [iPython Notebooks](https://github.com/bugra/pydata-dal-2015)
 
