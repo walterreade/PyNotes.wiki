@@ -11,42 +11,38 @@
 [Python Data Analytics Workshop - NumPy, pandas, matplotlib, and SciPy](https://www.youtube.com/watch?v=giG3oUj6NSY)
 * By: Vivian Zhang
 
-[]()
-* By: 
+[Blaze in the Real World](https://www.youtube.com/watch?v=x0svOPW6DdE)
+* By: Phillip Cloud
 
-[]()
-* By: 
+[Python in Scientific Research](https://www.youtube.com/watch?v=MmDGN6-7fYI)
+* By: Andy R. Terrel
 
-[]()
-* By: 
+[Integration With the Vernacular the NumPy Approach](https://www.youtube.com/watch?v=u2yvNw49AX4)
+* By: James Powell
 
-[]()
-* By: 
+[State of the Py, 2015](https://www.youtube.com/watch?v=Pkwygl3cgmU)
+* By: Peter Wang
 
-[]()
-* By: 
+[To the Future with Jupyter](https://www.youtube.com/watch?v=S936yBCixfc)
+* By: Kyle Kelley
 
-[]()
-* By: 
+[Deploying scikit learn Models in Production](https://www.youtube.com/watch?v=AwjeRg1u5VI)
+* By: Rajat Arya
 
-[]()
-* By: 
+[Beyond t tests - How to Conclude an Online Experiment Using Python](https://www.youtube.com/watch?v=8V05QOYjt0k)
+* By: Volodymyr Kazantsev
 
-[]()
-* By: 
+[Bokeh Tutorial](https://www.youtube.com/watch?v=S11GfFlQgtw)
+* By: Bryan Van De Ven
 
-[]()
-* By: 
+[SFrame - A Scalable, Out of Core Dataframe for Machine Learning](https://www.youtube.com/watch?v=wUOMaKYtaMY)
+* By: Yucheng Low
 
-[]()
-* By: 
+[A Python Module for Data Analytics with Interval Computing](https://www.youtube.com/watch?v=8Aig0RBisQ0)
+* By: Chenyi Hu
 
-[]()
-* By: 
+[Odo - Shape Shifting Data—A Handy Tool to Guide You from CSV HDFS and Beyond](https://www.youtube.com/watch?v=r2yeWiUt4Vw)
+* By: Ben Zaitlen
 
-[]()
-* By: 
-
-[]()
-* By: 
-
+[Reproducible Multi language Data Science with Conda](https://www.youtube.com/watch?v=Siyzif14eAc)
+* By: Christine Doig
